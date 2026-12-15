@@ -30,7 +30,7 @@ export default function MembersSection() {
             DIREKTORI &amp; STRUKTUR KELAS
           </p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-chakramaya-navy sm:text-3xl">
-            Dosen Wali, Pengurus &amp; Anggota Chakramaya
+            Kaprodi, Pengurus &amp; Anggota Chakramaya
           </h2>
         </div>
 
@@ -38,7 +38,7 @@ export default function MembersSection() {
           <div className="rounded-lg border border-slate-200 bg-white p-6 lg:col-span-5">
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-chakramaya-blue">
               <GraduationCap className="h-4 w-4" />
-              Dosen Wali
+              Kepala Prodi
             </span>
             <div className="mt-4 flex items-start gap-4">
               <Avatar
